@@ -158,13 +158,29 @@ Override venv path: `make install VENV=path/to/venv`. Update deps later with `ma
 
 ## End-to-End Flow
 
+Full project documentation is available in
+[docs/POC_GEAP_Project_Documentation.html](docs/POC_GEAP_Project_Documentation.html).
+The main architecture diagram is available as
+[architecture_diagram.png](architecture_diagram.png) and
+[architecture_diagram.svg](architecture_diagram.svg).
+
 See the visual walkthrough in [docs/end-to-end-flow.md](docs/end-to-end-flow.md).
 If Mermaid diagrams do not render in your IDE, open [docs/end-to-end-flow.html](docs/end-to-end-flow.html).
 For a shareable image, use [docs/end-to-end-flow.png](docs/end-to-end-flow.png).
 For slide decks or large screens, use [docs/end-to-end-flow-high-res.png](docs/end-to-end-flow-high-res.png).
 
+## Sharing Access
+
+Gemini Enterprise agents are not public "anyone with the link" experiences.
+Testers need access to the Gemini Enterprise app and the specific custom agent.
+Share agents from **Gemini Enterprise** > **Agents** > selected agent >
+**User permissions**, then add an allowed user or Google Group.
+
 ## Phases
 
 1. Foundation (Terraform) → 2. Single-agent (CustomerAgent + retrieval) → 3. Multi-agent + Memory → 4. Gateway policies + Eval → 5. Agent Runtime deploy.
 
-See [docs in code comments]; per-agent system prompts live in [retail_agent/prompts.py](retail_agent/prompts.py).
+See code comments for implementation notes; per-agent system prompts live in
+[agents/retail_agent/prompts.py](agents/retail_agent/prompts.py),
+[agents/proptech_agent/prompts.py](agents/proptech_agent/prompts.py), and
+[agents/manufacturing_agent/prompts.py](agents/manufacturing_agent/prompts.py).
