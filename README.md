@@ -3,6 +3,31 @@
 Multi-agent POCs for **Retail**, **PropTech**, and **Manufacturing** on the
 **Gemini Enterprise Agent Platform** (Vertex AI + ADK).
 
+## Current Status
+
+| Component | Status |
+| --- | --- |
+| Cloud Run MCP tool gateway | Deployed |
+| Retail Agent | Deployed to Vertex AI Agent Engine |
+| PropTech Agent | Deployed to Vertex AI Agent Engine |
+| Manufacturing Agent | Deployed to Vertex AI Agent Engine |
+| Project documentation | Complete |
+| Architecture and flow diagrams | Complete |
+| Offline evaluation | Available through `make eval-all` |
+
+## Quick Demo Prompts
+
+Use these prompts for a fast review of the three deployed Gemini Enterprise
+agents:
+
+```text
+Retail: Find me a stable kayak for fishing and check if it is available in store 091.
+
+PropTech: Find me 2-bedroom properties in Boston and compare the best options.
+
+Manufacturing: ROBOT-04 has a wrist axis fault. Diagnose likely causes and suggest parts or work order steps.
+```
+
 ## Architecture At A Glance
 
 ![POC_GEAP architecture diagram](architecture_diagram.png)
@@ -15,6 +40,12 @@ answers.
 For the detailed walkthrough, see
 [docs/end-to-end-flow.md](docs/end-to-end-flow.md) and
 [docs/POC_GEAP_Project_Documentation.html](docs/POC_GEAP_Project_Documentation.html).
+
+## Demo Screenshots
+
+| Retail | PropTech | Manufacturing |
+| --- | --- | --- |
+| ![Retail demo screenshot](docs/screenshots/retail_demo.png) | ![PropTech demo screenshot](docs/screenshots/proptech_demo.png) | ![Manufacturing demo screenshot](docs/screenshots/manufacturing_demo.png) |
 
 ## Layout
 
@@ -115,6 +146,11 @@ make deploy-all
 The deploy script bundles the agent packages, retrieval code, and local vector
 indexes so the remote agents can run even while online Vector Search endpoint
 deployment is blocked.
+
+**Cleanup/cost note:** each Agent Engine deployment can create new reasoning
+engine resources. After demos or redeployments, delete older unused reasoning
+engines and Cloud Run revisions that are no longer needed to avoid clutter and
+unnecessary cost.
 
 After `make deploy-all` prints the `projects/.../locations/.../reasoningEngines/...`
 resource names, register each ADK agent in Gemini Enterprise:
