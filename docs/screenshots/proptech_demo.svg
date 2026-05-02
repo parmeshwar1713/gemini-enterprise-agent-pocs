@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <rect width="1440" height="900" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1440" height="72" fill="#0f172a"/>
+  <text x="48" y="45" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Gemini Enterprise</text>
+  <text x="1320" y="45" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="15" fill="#cbd5e1">GEAP PropTech Agent</text>
+  <rect x="32" y="104" width="280" height="744" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="64" y="152" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Agents</text>
+  <text x="64" y="216" font-family="Inter, Arial, sans-serif" font-size="14" fill="#64748b">Retail Agent</text>
+  <rect x="56" y="252" width="224" height="52" rx="12" fill="#ede9fe"/>
+  <text x="78" y="285" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#5b21b6">PropTech Agent</text>
+  <text x="64" y="356" font-family="Inter, Arial, sans-serif" font-size="14" fill="#64748b">Manufacturing Agent</text>
+  <rect x="344" y="104" width="1064" height="744" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="384" y="156" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">PropTech Agent Demo</text>
+  <text x="384" y="184" font-family="Inter, Arial, sans-serif" font-size="14" fill="#64748b">Placeholder for Gemini Enterprise screenshot</text>
+  <rect x="650" y="236" width="694" height="82" rx="20" fill="#2563eb"/>
+  <text x="682" y="286" font-family="Inter, Arial, sans-serif" font-size="18" fill="#ffffff">Find me 2-bedroom properties in Boston and compare the best options.</text>
+  <rect x="384" y="372" width="892" height="220" rx="20" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="424" y="416" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Top Boston 2-bedroom matches</text>
+  <line x1="424" y1="448" x2="1236" y2="448" stroke="#cbd5e1"/>
+  <text x="424" y="486" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155">L-1001 - 12 Beacon St</text>
+  <text x="424" y="520" font-family="Inter, Arial, sans-serif" font-size="15" fill="#475569">$895k, 2 bed / 2 bath, parking, Beacon Hill</text>
+  <text x="424" y="562" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155">L-1004 - 88 Tremont St</text>
+  <text x="424" y="596" font-family="Inter, Arial, sans-serif" font-size="15" fill="#475569">$775k, 2 bed / 1 bath, lower price, no parking</text>
+  <rect x="384" y="660" width="960" height="72" rx="16" fill="#f1f5f9"/>
+  <text x="424" y="704" font-family="Inter, Arial, sans-serif" font-size="16" fill="#475569">Replace this placeholder with docs/screenshots/proptech_demo.png when the final screenshot is available.</text>
+</svg>
