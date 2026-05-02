@@ -1,0 +1,19 @@
+SOP-CNC-014 — CNC Spindle Temperature Excursion
+
+Section 1. Trigger.
+Spindle bearing temperature exceeds 75 °C sustained for 5 minutes during
+normal operation, OR rate-of-rise greater than 2 °C/min.
+
+Section 2. Likely Root Causes.
+2.1 Coolant flow blockage or pump degradation (~50%).
+2.2 Spindle bearing wear (~25%).
+2.3 Tool overload / excessive feed-rate (~15%).
+2.4 Ambient temperature in the cell exceeding spec (~10%).
+
+Section 3. Immediate Action.
+3.1 Reduce spindle load to 50% via the controller and observe whether
+temperature stabilizes within 3 minutes.
+3.2 Verify coolant flow at the manifold — minimum 8 L/min at 4 bar.
+3.3 If flow is insufficient, follow SOP-COOL-007 to bleed and prime the system.
+3.4 If temperature continues to rise after load reduction and verified flow,
+issue a draft work order for spindle bearing inspection (parts: BRG-CNC-12).

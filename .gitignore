@@ -1,0 +1,17 @@
+.venv/
+.DS_Store
+.adk/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+*.egg-info/
+eval/last_run.json
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl

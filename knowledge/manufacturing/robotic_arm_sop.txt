@@ -1,0 +1,18 @@
+Robotic Arm Axis Fault SOP
+
+Applicable assets: ROBOT-04, ROBOT-09 and similar six-axis robotic arms.
+
+Symptoms: intermittent axis following error, rising servo current, longer cycle time, wrist harness alarms, encoder communication faults, or abnormal vibration during acceleration.
+
+Initial checks:
+1. Place the robot cell in a safe stopped state and follow lockout/tagout policy.
+2. Review the last 24 hours of axis current, cycle time, and vibration telemetry.
+3. Inspect wrist harness strain relief, dress pack routing, and connector seating.
+4. Verify payload and end-effector weight against the active robot program.
+5. Check servo drive alarm history before replacing components.
+
+Recommended actions:
+- If current is rising with stable vibration, inspect payload, brake drag, and servo drive cooling.
+- If vibration rises during acceleration, inspect reducer backlash and mounting bolts.
+- If faults correlate with wrist rotation, inspect wrist harness and encoder cable.
+- Create a CMMS draft work order for parts only after confirming the fault pattern.

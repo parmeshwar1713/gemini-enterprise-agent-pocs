@@ -1,0 +1,27 @@
+SOP-PUMP-001 — Centrifugal Pump Vibration Anomaly Response
+
+Section 1. Purpose.
+Define the standard response when a centrifugal pump exhibits sustained
+vibration above the alarm threshold (4.5 mm/s RMS) for more than 10 minutes.
+
+Section 2. Likely Root Causes (ranked by historical frequency).
+2.1 Bearing wear / pitting (most common; ~45% of incidents).
+2.2 Coupling misalignment (~25%).
+2.3 Cavitation due to insufficient suction head (~15%).
+2.4 Impeller imbalance from debris or wear (~10%).
+2.5 Foundation looseness (~5%).
+
+Section 3. First Diagnostic Steps.
+3.1 Confirm the alarm with a handheld vibration analyzer at the drive-end and
+non-drive-end bearing housings.
+3.2 Capture FFT spectrum; bearing defect frequencies indicate 2.1.
+3.3 Inspect coupling for visible misalignment or shim displacement.
+3.4 Verify suction pressure — if below NPSH-required, suspect 2.3.
+
+Section 4. Required Parts (typical).
+- BRG-204A — drive-end deep-groove ball bearing.
+- SEAL-19B — mechanical seal.
+- COUP-77 — flexible jaw coupling insert.
+
+Section 5. Lockout / Tagout.
+LOTO must be applied per plant SOP-SAFE-002 before any maintenance contact.

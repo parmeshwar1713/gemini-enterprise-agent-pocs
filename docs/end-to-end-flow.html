@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>POC_GEAP End-to-End Flow</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --ink: #172033;
+      --muted: #5b6475;
+      --line: #c8d0dc;
+      --entry: #0f766e;
+      --orch: #1d4ed8;
+      --agent: #e8fbff;
+      --agent-border: #0891b2;
+      --data: #fff4cf;
+      --data-border: #d97706;
+      --ok: #16a34a;
+      --panel: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    header {
+      background: #101827;
+      color: #fff;
+      padding: 28px clamp(20px, 5vw, 64px);
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 4vw, 46px);
+      letter-spacing: 0;
+    }
+
+    header p {
+      max-width: 980px;
+      margin: 0;
+      color: #d8deea;
+      font-size: 17px;
+    }
+
+    main {
+      width: min(1320px, calc(100% - 32px));
+      margin: 28px auto 56px;
+    }
+
+    section {
+      background: var(--panel);
+      border: 1px solid #dde3ec;
+      border-radius: 8px;
+      padding: 22px;
+      margin: 20px 0;
+      box-shadow: 0 12px 32px rgba(23, 32, 51, 0.07);
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      font-size: 23px;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 0 0 14px;
+      font-size: 18px;
+      letter-spacing: 0;
+    }
+
+    .legend,
+    .quick {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 10px;
+    }
+
+    .pill {
+      border: 1px solid #d9e1eb;
+      border-radius: 8px;
+      padding: 10px 12px;
+      background: #fff;
+      color: var(--muted);
+    }
+
+    .diagram {
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+
+    .flow {
+      min-width: 980px;
+      display: grid;
+      grid-template-columns: 170px 42px 250px 42px 1fr 42px 260px 42px 180px;
+      align-items: center;
+      gap: 0;
+    }
+
+    .domain-grid {
+      min-width: 960px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(240px, 1fr));
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .stack {
+      display: grid;
+      gap: 10px;
+    }
+
+    .card {
+      border-radius: 8px;
+      border: 2px solid #d7dde8;
+      background: #fff;
+      padding: 13px 14px;
+      min-height: 70px;
+    }
+
+    .card strong {
+      display: block;
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    .card span {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .entry {
+      background: var(--entry);
+      border-color: #115e59;
+      color: #fff;
+    }
+
+    .entry strong,
+    .entry span,
+    .orch strong,
+    .orch span,
+    .answer strong,
+    .answer span {
+      color: #fff;
+    }
+
+    .orch {
+      background: var(--orch);
+      border-color: #1e3a8a;
+      color: #fff;
+    }
+
+    .agent {
+      background: var(--agent);
+      border-color: var(--agent-border);
+    }
+
+    .data {
+      background: var(--data);
+      border-color: var(--data-border);
+    }
+
+    .answer {
+      background: var(--ok);
+      border-color: #166534;
+      color: #fff;
+    }
+
+    .arrow {
+      height: 2px;
+      background: var(--line);
+      position: relative;
+      margin: 0 8px;
+    }
+
+    .arrow::after {
+      content: "";
+      position: absolute;
+      right: -1px;
+      top: -5px;
+      border-left: 9px solid var(--line);
+      border-top: 6px solid transparent;
+      border-bottom: 6px solid transparent;
+    }
+
+    .domain {
+      border: 1px solid #dce3ed;
+      border-radius: 8px;
+      padding: 14px;
+      background: #fbfcfe;
+    }
+
+    .domain h3 {
+      color: #101827;
+    }
+
+    .lane {
+      display: grid;
+      grid-template-columns: 220px 40px 1fr;
+      gap: 0;
+      align-items: center;
+      min-width: 780px;
+      margin: 10px 0;
+    }
+
+    .tools {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(150px, 1fr));
+      gap: 8px;
+      min-width: 980px;
+    }
+
+    .step {
+      min-height: 92px;
+    }
+
+    code {
+      background: #eef2f7;
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+
+    @media (max-width: 720px) {
+      main {
+        width: calc(100% - 20px);
+      }
+
+      section {
+        padding: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>POC_GEAP End-to-End Flow</h1>
+    <p>Three Gemini Enterprise Agent Platform POCs: Retail, PropTech, and Manufacturing, all running on ADK agents, shared tools, retrieval knowledge, evaluation, and Vertex Agent Runtime deployment.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Executive Architecture</h2>
+      <div class="diagram">
+        <div class="flow">
+          <div class="card entry">
+            <strong>User or evaluator</strong>
+            <span>Asks a domain question</span>
+          </div>
+          <div class="arrow"></div>
+          <div class="card entry">
+            <strong>ADK Web UI</strong>
+            <span><code>make run</code> on port 8000</span>
+          </div>
+          <div class="arrow"></div>
+          <div class="domain-grid">
+            <div class="domain">
+              <h3>Retail</h3>
+              <div class="stack">
+                <div class="card orch"><strong>RetailOrchestrator</strong><span>Routes shopper intent</span></div>
+                <div class="card agent"><strong>CustomerAgent</strong><span>Product Q&A, recommendations, orders</span></div>
+                <div class="card agent"><strong>InventoryAgent</strong><span>Stock, stores, restock ETA</span></div>
+                <div class="card agent"><strong>PromotionAgent</strong><span>Discount and loyalty pricing</span></div>
+              </div>
+            </div>
+            <div class="domain">
+              <h3>PropTech</h3>
+              <div class="stack">
+                <div class="card orch"><strong>PropTechOrchestrator</strong><span>Routes property intent</span></div>
+                <div class="card agent"><strong>BuyerAssistant</strong><span>Search and compare listings</span></div>
+                <div class="card agent"><strong>PropertyKnowledgeAgent</strong><span>Legal, HOA, lease Q&A</span></div>
+                <div class="card agent"><strong>SchedulerAgent</strong><span>Tour slots and booking</span></div>
+              </div>
+            </div>
+            <div class="domain">
+              <h3>Manufacturing</h3>
+              <div class="stack">
+                <div class="card orch"><strong>ManufacturingOrchestrator</strong><span>Routes plant operations intent</span></div>
+                <div class="card agent"><strong>MonitoringAgent</strong><span>Telemetry and anomalies</span></div>
+                <div class="card agent"><strong>DiagnosticsAgent</strong><span>Root-cause hypotheses</span></div>
+                <div class="card agent"><strong>RecommendationAgent</strong><span>Maintenance plan and draft work order</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="arrow"></div>
+          <div class="stack">
+            <div class="card data"><strong>google-genai + Vector Search</strong><span>Retail catalog, property docs, manufacturing SOPs</span></div>
+            <div class="card data"><strong>BigQuery</strong><span>Retail order history</span></div>
+            <div class="card data"><strong>MCP Tool Gateway</strong><span><code>make tools-serve</code> on port 8080</span></div>
+            <div class="card data"><strong>Mock enterprise systems</strong><span>Inventory, listings, telemetry, parts, calendar, CMMS</span></div>
+          </div>
+          <div class="arrow"></div>
+          <div class="card answer">
+            <strong>Grounded final answer</strong>
+            <span>Citations, numbers, or next action</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Runtime Sequence</h2>
+      <div class="diagram">
+        <div class="steps">
+          <div class="card step entry"><strong>1. User asks</strong><span>Retail, PropTech, or Manufacturing question</span></div>
+          <div class="card step entry"><strong>2. ADK UI sends</strong><span>Message goes to selected root_agent</span></div>
+          <div class="card step orch"><strong>3. Orchestrator routes</strong><span>Intent is delegated with AgentTool</span></div>
+          <div class="card step agent"><strong>4. Specialist acts</strong><span>Sub-agent chooses the right tool</span></div>
+          <div class="card step data"><strong>5. Tools return data</strong><span>retrieval, BigQuery, or MCP/REST-shim result</span></div>
+          <div class="card step answer"><strong>6. Answer composed</strong><span>Final response is grounded and actionable</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Domain Drill-Downs</h2>
+
+      <h3>Retail</h3>
+      <div class="diagram">
+        <div class="lane">
+          <div class="card orch"><strong>RetailOrchestrator</strong><span>Shopper query router</span></div>
+          <div class="arrow"></div>
+          <div class="tools">
+            <div class="card agent"><strong>CustomerAgent</strong><span><code>rag_search_catalog</code>, <code>get_orders</code></span></div>
+            <div class="card agent"><strong>InventoryAgent</strong><span><code>get_stock</code>, <code>nearest_stores</code>, <code>restock_eta</code></span></div>
+            <div class="card agent"><strong>PromotionAgent</strong><span><code>get_promotions</code>, <code>compute_final_price</code></span></div>
+          </div>
+        </div>
+      </div>
+
+      <h3>PropTech</h3>
+      <div class="diagram">
+        <div class="lane">
+          <div class="card orch"><strong>PropTechOrchestrator</strong><span>Property query router</span></div>
+          <div class="arrow"></div>
+          <div class="tools">
+            <div class="card agent"><strong>BuyerAssistant</strong><span><code>search_listings</code>, <code>compare_listings</code></span></div>
+            <div class="card agent"><strong>PropertyKnowledgeAgent</strong><span><code>rag_search_docs</code></span></div>
+            <div class="card agent"><strong>SchedulerAgent</strong><span><code>find_slots</code>, <code>book_tour</code></span></div>
+          </div>
+        </div>
+      </div>
+
+      <h3>Manufacturing</h3>
+      <div class="diagram">
+        <div class="lane">
+          <div class="card orch"><strong>ManufacturingOrchestrator</strong><span>Plant operations router</span></div>
+          <div class="arrow"></div>
+          <div class="tools">
+            <div class="card agent"><strong>MonitoringAgent</strong><span><code>query_telemetry</code></span></div>
+            <div class="card agent"><strong>DiagnosticsAgent</strong><span><code>query_telemetry</code>, <code>rag_search_sop</code></span></div>
+            <div class="card agent"><strong>RecommendationAgent</strong><span><code>lookup_parts</code>, <code>create_workorder_draft</code></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Build, Evaluate, Deploy</h2>
+      <div class="diagram">
+        <div class="steps">
+          <div class="card step"><strong>Install</strong><span><code>make install</code></span></div>
+          <div class="card step"><strong>Run tools</strong><span><code>make tools-serve</code></span></div>
+          <div class="card step"><strong>Run agents</strong><span><code>make run</code></span></div>
+          <div class="card step data"><strong>Create knowledge</strong><span><code>make knowledge</code> builds GenAI embedding indexes</span></div>
+          <div class="card step data"><strong>Evaluate</strong><span><code>make eval-all</code> reports tool-call F1 and latency</span></div>
+          <div class="card step answer"><strong>Deploy</strong><span><code>make deploy-all</code> publishes to Vertex Agent Runtime</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How To Read It</h2>
+      <div class="quick">
+        <div class="pill">Start the MCP tool gateway with <code>make tools-serve</code>.</div>
+        <div class="pill">Start ADK with <code>make run</code>.</div>
+        <div class="pill">Pick <code>retail_agent</code>, <code>proptech_agent</code>, or <code>manufacturing_agent</code>.</div>
+        <div class="pill">The orchestrator delegates to specialist agents.</div>
+        <div class="pill">Specialists call retrieval, BigQuery, or the MCP tool gateway.</div>
+        <div class="pill">The orchestrator returns a grounded final answer.</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

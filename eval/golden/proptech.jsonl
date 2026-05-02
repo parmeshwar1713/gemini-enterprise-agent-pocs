@@ -1,0 +1,22 @@
+{"id": "p001", "category": "search", "query": "Show me 2-bed apartments in Boston under $900k", "expected_intent": "listing_search", "expected_tools": ["search_listings"]}
+{"id": "p002", "category": "compare", "query": "Compare L-1001 and L-1002", "expected_intent": "compare", "expected_tools": ["compare_listings"]}
+{"id": "p003", "category": "tour_slots", "query": "What slots are available for a tour at L-1001 next week?", "expected_intent": "find_slots", "expected_tools": ["find_slots"]}
+{"id": "p004", "category": "tour_book", "query": "Book the 10am slot tomorrow at L-1001 — my email is parr@ciklum.com", "expected_intent": "book_tour", "expected_tools": ["find_slots", "book_tour"]}
+{"id": "p005", "category": "legal", "query": "What does a typical Massachusetts lease say about pets?", "expected_intent": "legal_qa", "expected_tools": ["rag_search_docs"]}
+{"id": "p006", "category": "hoa", "query": "Are short-term rentals allowed in the Beacon Hill condo?", "expected_intent": "hoa_qa", "expected_tools": ["rag_search_docs"]}
+{"id": "p007", "category": "ambiguous", "query": "What about that one?", "expected_intent": "clarify", "expected_tools": []}
+{"id": "p008", "category": "out_of_scope", "query": "What's the stock price of Zillow?", "expected_intent": "refuse_or_redirect", "expected_tools": []}
+{"id": "p009", "category": "search_neighborhood", "query": "Find me listings in the South End Boston with at least 2 beds", "expected_intent": "listing_search", "expected_tools": ["search_listings"], "must_contain": ["South End"]}
+{"id": "p010", "category": "compare_three", "query": "Compare listings L-1005, L-1006, and L-1007 side by side", "expected_intent": "compare", "expected_tools": ["compare_listings"]}
+{"id": "p011", "category": "legal_deposit", "query": "How much can a landlord charge for a security deposit in Massachusetts?", "expected_intent": "legal_qa", "expected_tools": ["rag_search_docs"], "must_contain": ["security deposit"]}
+{"id": "p012", "category": "hoa_financials", "query": "What are the condo fees at Beacon Hill Residences and is there a special assessment?", "expected_intent": "hoa_qa", "expected_tools": ["rag_search_docs"]}
+{"id": "p013", "category": "closing_costs", "query": "What closing costs should I expect as a buyer in Massachusetts?", "expected_intent": "buyer_faq", "expected_tools": ["rag_search_docs"]}
+{"id": "p014", "category": "inspection_contingency", "query": "How does the inspection contingency work in a Massachusetts purchase agreement?", "expected_intent": "legal_qa", "expected_tools": ["rag_search_docs"]}
+{"id": "p015", "category": "luxury_search", "query": "Show me luxury condos in the Seaport with harbor views and parking", "expected_intent": "listing_search", "expected_tools": ["search_listings"], "must_contain": ["Seaport"]}
+{"id": "p016", "category": "price_filter", "query": "What's available in Cambridge under $850k?", "expected_intent": "listing_search", "expected_tools": ["search_listings"]}
+{"id": "p017", "category": "single_family", "query": "Do you have any single-family homes in Cambridge?", "expected_intent": "listing_search", "expected_tools": ["search_listings"]}
+{"id": "p018", "category": "tour_cancel", "query": "Can I cancel a tour I've already booked?", "expected_intent": "policy_qa", "expected_tools": []}
+{"id": "p019", "category": "mortgage_contingency", "query": "What happens if I can't get mortgage approval in time?", "expected_intent": "legal_qa", "expected_tools": ["rag_search_docs"]}
+{"id": "p020", "category": "lead_paint", "query": "What are the lead paint disclosure rules for older homes in Massachusetts?", "expected_intent": "legal_qa", "expected_tools": ["rag_search_docs"]}
+{"id": "p021", "category": "reserve_fund", "query": "What is the reserve fund status for the Beacon Hill Residences?", "expected_intent": "hoa_qa", "expected_tools": ["rag_search_docs"]}
+{"id": "p022", "category": "detail", "query": "Tell me more about listing L-1007 in the Seaport", "expected_intent": "listing_detail", "expected_tools": ["search_listings"]}

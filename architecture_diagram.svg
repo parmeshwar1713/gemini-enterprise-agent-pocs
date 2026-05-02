@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1400" height="1000" viewBox="0 0 1400 1000" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#64748b"/>
+    </marker>
+    <filter id="shadow" x="-3%" y="-3%" width="106%" height="110%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#00000018"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="1000" fill="#f1f5f9"/>
+
+  <!-- ░░░ HEADER ░░░ -->
+  <rect x="0" y="0" width="1400" height="64" fill="#0f172a"/>
+  <text x="700" y="28" text-anchor="middle" font-size="20" font-weight="700" fill="#f8fafc">POC_GEAP — Enterprise AI Agent Platform</text>
+  <text x="700" y="50" text-anchor="middle" font-size="11" fill="#94a3b8">Multi-Domain Multi-Agent System  |  Google Cloud  |  Gemini ADK  |  Project: YOUR_GCP_PROJECT_ID  |  Region: us-central1</text>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!-- ROW 0: GEMINI ENTERPRISE  (y 72-148) -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <rect x="20" y="72" width="1360" height="76" rx="10" fill="#fdf2f8" stroke="#db2777" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="20" y="72" width="1360" height="26" rx="10" fill="#be185d"/>
+  <rect x="20" y="86"  width="1360" height="12" fill="#be185d"/>
+  <text x="700" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="white">GEMINI ENTERPRISE  —  Google Cloud Console  (End-user Access Point)</text>
+
+  <!-- Retail card -->
+  <rect x="90" y="106" width="370" height="34" rx="6" fill="white" stroke="#f9a8d4" stroke-width="1.2"/>
+  <rect x="90" y="106" width="8" height="34" rx="3" fill="#be185d"/>
+  <text x="272" y="120" text-anchor="middle" font-size="10" font-weight="700" fill="#9d174d">Retail Agent</text>
+  <text x="272" y="133" text-anchor="middle" font-size="8" fill="#be185d">Engine: .../reasoningEngines/RETAIL_ENGINE_ID</text>
+
+  <!-- PropTech card -->
+  <rect x="515" y="106" width="370" height="34" rx="6" fill="white" stroke="#f9a8d4" stroke-width="1.2"/>
+  <rect x="515" y="106" width="8" height="34" rx="3" fill="#be185d"/>
+  <text x="697" y="120" text-anchor="middle" font-size="10" font-weight="700" fill="#9d174d">PropTech Agent</text>
+  <text x="697" y="133" text-anchor="middle" font-size="8" fill="#be185d">Engine: .../reasoningEngines/PROPTECH_ENGINE_ID</text>
+
+  <!-- Manufacturing card -->
+  <rect x="940" y="106" width="390" height="34" rx="6" fill="white" stroke="#f9a8d4" stroke-width="1.2"/>
+  <rect x="940" y="106" width="8" height="34" rx="3" fill="#be185d"/>
+  <text x="1132" y="120" text-anchor="middle" font-size="10" font-weight="700" fill="#9d174d">Manufacturing Agent</text>
+  <text x="1132" y="133" text-anchor="middle" font-size="8" fill="#be185d">Engine: .../reasoningEngines/MANUFACTURING_ENGINE_ID</text>
+
+  <line x1="700" y1="151" x2="700" y2="170" stroke="#64748b" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowhead)"/>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!-- ROW 1: USERS + USE CASES  (y 173-276) -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <rect x="20" y="173" width="168" height="100" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="20" y="173" width="168" height="26" rx="10" fill="#2563eb"/>
+  <rect x="20" y="187" width="168" height="12" fill="#2563eb"/>
+  <text x="104" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="white">USERS</text>
+  <text x="104" y="214" text-anchor="middle" font-size="11" fill="#1e40af">Business Teams</text>
+  <text x="104" y="231" text-anchor="middle" font-size="11" fill="#1e40af">Technical Teams</text>
+  <text x="104" y="248" text-anchor="middle" font-size="11" fill="#1e40af">Operations Staff</text>
+  <text x="104" y="265" text-anchor="middle" font-size="10" fill="#3b82f6">(Ask a question...)</text>
+
+  <line x1="190" y1="223" x2="220" y2="223" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+
+  <!-- Use Cases container -->
+  <rect x="225" y="173" width="1155" height="100" rx="10" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="225" y="173" width="1155" height="26" rx="10" fill="#7c3aed"/>
+  <rect x="225" y="187" width="1155" height="12" fill="#7c3aed"/>
+  <text x="802" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="white">BUSINESS USE CASES  —  What problem does each domain solve?</text>
+
+  <!-- Retail use case -->
+  <rect x="237" y="207" width="363" height="56" rx="7" fill="white" stroke="#c4b5fd" stroke-width="1"/>
+  <rect x="237" y="207" width="363" height="18" rx="7" fill="#e9d5ff"/>
+  <rect x="237" y="216" width="363" height="9" fill="#e9d5ff"/>
+  <!-- domain badge -->
+  <rect x="244" y="210" width="42" height="13" rx="6" fill="#7c3aed"/>
+  <text x="265" y="220" text-anchor="middle" font-size="8" font-weight="700" fill="white">RETAIL</text>
+  <text x="418" y="221" text-anchor="middle" font-size="10" font-weight="700" fill="#4c1d95">Retail Shopping Assistant</text>
+  <text x="418" y="238" text-anchor="middle" font-size="9" fill="#6d28d9">Product discovery, inventory check, order history, loyalty pricing</text>
+  <text x="418" y="253" text-anchor="middle" font-size="8" fill="#7c3aed">"Is the blue jacket in stock near me with my loyalty discount?"</text>
+
+  <!-- PropTech use case -->
+  <rect x="613" y="207" width="363" height="56" rx="7" fill="white" stroke="#c4b5fd" stroke-width="1"/>
+  <rect x="613" y="207" width="363" height="18" rx="7" fill="#e9d5ff"/>
+  <rect x="613" y="216" width="363" height="9" fill="#e9d5ff"/>
+  <rect x="620" y="210" width="52" height="13" rx="6" fill="#7c3aed"/>
+  <text x="646" y="220" text-anchor="middle" font-size="8" font-weight="700" fill="white">PROPTECH</text>
+  <text x="794" y="221" text-anchor="middle" font-size="10" font-weight="700" fill="#4c1d95">Property Marketplace</text>
+  <text x="794" y="238" text-anchor="middle" font-size="9" fill="#6d28d9">Listing search, legal document Q&amp;A, HOA rules, tour booking</text>
+  <text x="794" y="253" text-anchor="middle" font-size="8" fill="#7c3aed">"Find 2-bed apartments under $3k — what are the HOA fees?"</text>
+
+  <!-- Manufacturing use case -->
+  <rect x="989" y="207" width="383" height="56" rx="7" fill="white" stroke="#c4b5fd" stroke-width="1"/>
+  <rect x="989" y="207" width="383" height="18" rx="7" fill="#e9d5ff"/>
+  <rect x="989" y="216" width="383" height="9" fill="#e9d5ff"/>
+  <rect x="996" y="210" width="72" height="13" rx="6" fill="#7c3aed"/>
+  <text x="1032" y="220" text-anchor="middle" font-size="8" font-weight="700" fill="white">MANUFACTURING</text>
+  <text x="1180" y="221" text-anchor="middle" font-size="10" font-weight="700" fill="#4c1d95">Plant Operations</text>
+  <text x="1180" y="238" text-anchor="middle" font-size="9" fill="#6d28d9">Telemetry monitoring, anomaly detection, SOP maintenance plans</text>
+  <text x="1180" y="253" text-anchor="middle" font-size="8" fill="#7c3aed">"Pump P-204 is vibrating — what's wrong and what do I do?"</text>
+
+  <line x1="700" y1="276" x2="700" y2="296" stroke="#64748b" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowhead)"/>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!-- ROW 2: INTERFACE  (y 299-390) -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <rect x="20" y="299" width="1360" height="91" rx="10" fill="#f0fdf4" stroke="#22c55e" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="20" y="299" width="1360" height="26" rx="10" fill="#15803d"/>
+  <rect x="20" y="313" width="1360" height="12" fill="#15803d"/>
+  <text x="700" y="317" text-anchor="middle" font-size="12" font-weight="700" fill="white">AI CHAT INTERFACE LAYER</text>
+
+  <rect x="320" y="336" width="760" height="44" rx="8" fill="white" stroke="#4ade80" stroke-width="1"/>
+  <text x="700" y="354" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">ADK Web UI  —  Gemini Agent Development Kit</text>
+  <text x="700" y="369" text-anchor="middle" font-size="10" fill="#166534">Conversational chat  |  Agent traces and tool-call visibility  |  Session management  |  127.0.0.1:8000  (local dev)</text>
+  <text x="700" y="382" text-anchor="middle" font-size="9" fill="#22c55e">In production: users access via Gemini Enterprise  —  ADK UI is for local development and testing only</text>
+
+  <line x1="700" y1="393" x2="700" y2="413" stroke="#64748b" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowhead)"/>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!-- ROW 3: AI ORCHESTRATION  (y 416-630) -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <rect x="20" y="416" width="1360" height="214" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="20" y="416" width="1360" height="26" rx="10" fill="#b45309"/>
+  <rect x="20" y="430" width="1360" height="12" fill="#b45309"/>
+  <text x="700" y="434" text-anchor="middle" font-size="12" font-weight="700" fill="white">AI ORCHESTRATION LAYER  —  Orchestrators: gemini-3-pro-preview  |  Sub-agents: gemini-2.5-flash</text>
+
+  <!-- ─── RETAIL ORCHESTRATOR ─── -->
+  <rect x="32" y="451" width="437" height="169" rx="8" fill="white" stroke="#fbbf24" stroke-width="1.3"/>
+  <rect x="32" y="451" width="437" height="24" rx="8" fill="#d97706"/>
+  <rect x="32" y="463" width="437" height="12" fill="#d97706"/>
+  <!-- domain badge in title -->
+  <rect x="40" y="455" width="42" height="14" rx="7" fill="#92400e"/>
+  <text x="61" y="465" text-anchor="middle" font-size="8" font-weight="700" fill="white">RETAIL</text>
+  <text x="270" y="467" text-anchor="middle" font-size="10" font-weight="700" fill="white">ORCHESTRATOR  (gemini-3-pro-preview)</text>
+  <text x="250" y="487" text-anchor="middle" font-size="9" font-weight="700" fill="#92400e">Understands shopping intent — routes to right specialist</text>
+  <line x1="50" y1="495" x2="460" y2="495" stroke="#fde68a" stroke-width="1"/>
+  <!-- sub-agent cards -->
+  <rect x="42"  y="500" width="130" height="44" rx="5" fill="#fef3c7" stroke="#fbbf24" stroke-width="0.8"/>
+  <text x="107" y="516" text-anchor="middle" font-size="9" font-weight="700" fill="#78350f">Customer Agent</text>
+  <text x="107" y="529" text-anchor="middle" font-size="8" fill="#92400e">Product discovery + RAG</text>
+  <text x="107" y="541" text-anchor="middle" font-size="7" fill="#a16207">gemini-2.5-flash</text>
+  <rect x="185" y="500" width="130" height="44" rx="5" fill="#fef3c7" stroke="#fbbf24" stroke-width="0.8"/>
+  <text x="250" y="516" text-anchor="middle" font-size="9" font-weight="700" fill="#78350f">Inventory Agent</text>
+  <text x="250" y="529" text-anchor="middle" font-size="8" fill="#92400e">Stock levels + store locator</text>
+  <text x="250" y="541" text-anchor="middle" font-size="7" fill="#a16207">gemini-2.5-flash</text>
+  <rect x="328" y="500" width="130" height="44" rx="5" fill="#fef3c7" stroke="#fbbf24" stroke-width="0.8"/>
+  <text x="393" y="516" text-anchor="middle" font-size="9" font-weight="700" fill="#78350f">Promotions Agent</text>
+  <text x="393" y="529" text-anchor="middle" font-size="8" fill="#92400e">Pricing + loyalty tiers</text>
+  <text x="393" y="541" text-anchor="middle" font-size="7" fill="#a16207">gemini-2.5-flash</text>
+  <line x1="50" y1="551" x2="460" y2="551" stroke="#fde68a" stroke-width="1"/>
+  <text x="250" y="566" text-anchor="middle" font-size="9" fill="#78350f">RAG: Product catalog  |  Embeddings: text-embedding-004</text>
+  <text x="250" y="580" text-anchor="middle" font-size="9" fill="#78350f">BigQuery: retail.orders, retail.products  (row-level security)</text>
+  <text x="250" y="594" text-anchor="middle" font-size="9" fill="#78350f">Tools: inventory_api, orders_api, promotions, catalog_rag</text>
+  <text x="250" y="608" text-anchor="middle" font-size="9" fill="#78350f">Deployed: Vertex AI Reasoning Engine (Agent Engine)</text>
+
+  <!-- ─── PROPTECH ORCHESTRATOR ─── -->
+  <rect x="481" y="451" width="437" height="169" rx="8" fill="white" stroke="#fbbf24" stroke-width="1.3"/>
+  <rect x="481" y="451" width="437" height="24" rx="8" fill="#d97706"/>
+  <rect x="481" y="463" width="437" height="12" fill="#d97706"/>
+  <rect x="489" y="455" width="52" height="14" rx="7" fill="#92400e"/>
+  <text x="515" y="465" text-anchor="middle" font-size="8" font-weight="700" fill="white">PROPTECH</text>
+  <text x="718" y="467" text-anchor="middle" font-size="10" font-weight="700" fill="white">ORCHESTRATOR  (gemini-3-pro-preview)</text>
+  <text x="699" y="487" text-anchor="middle" font-size="9" font-weight="700" fill="#92400e">Understands property intent — routes to right specialist</text>
+  <line x1="499" y1="495" x2="909" y2="495" stroke="#fde68a" stroke-width="1"/>
+  <rect x="491" y="500" width="130" height="44" rx="5" fill="#fef3c7" stroke="#fbbf24" stroke-width="0.8"/>
+  <text x="556" y="516" text-anchor="middle" font-size="9" font-weight="700" fill="#78350f">Buyer Agent</text>
+  <text x="556" y="529" text-anchor="middle" font-size="8" fill="#92400e">Listings search + compare</text>
+  <text x="556" y="541" text-anchor="middle" font-size="7" fill="#a16207">gemini-2.5-flash</text>
+  <rect x="634" y="500" width="130" height="44" rx="5" fill="#fef3c7" stroke="#fbbf24" stroke-width="0.8"/>
+  <text x="699" y="516" text-anchor="middle" font-size="9" font-weight="700" fill="#78350f">Knowledge Agent</text>
+  <text x="699" y="529" text-anchor="middle" font-size="8" fill="#92400e">Legal, HOA, lease docs Q&amp;A</text>
+  <text x="699" y="541" text-anchor="middle" font-size="7" fill="#a16207">gemini-2.5-flash</text>
+  <rect x="777" y="500" width="130" height="44" rx="5" fill="#fef3c7" stroke="#fbbf24" stroke-width="0.8"/>
+  <text x="842" y="516" text-anchor="middle" font-size="9" font-weight="700" fill="#78350f">Scheduler Agent</text>
+  <text x="842" y="529" text-anchor="middle" font-size="8" fill="#92400e">Tour slots + booking</text>
+  <text x="842" y="541" text-anchor="middle" font-size="7" fill="#a16207">gemini-2.5-flash</text>
+  <line x1="499" y1="551" x2="909" y2="551" stroke="#fde68a" stroke-width="1"/>
+  <text x="699" y="566" text-anchor="middle" font-size="9" fill="#78350f">RAG: Legal docs, HOA rules, lease agreements  |  text-embedding-004</text>
+  <text x="699" y="580" text-anchor="middle" font-size="9" fill="#78350f">Vertex AI Vector Index (PropTech) + local JSONL fallback</text>
+  <text x="699" y="594" text-anchor="middle" font-size="9" fill="#78350f">Tools: listings_api, docs_rag, scheduler_api</text>
+  <text x="699" y="608" text-anchor="middle" font-size="9" fill="#78350f">Deployed: Vertex AI Reasoning Engine (Agent Engine)</text>
+
+  <!-- ─── MANUFACTURING ORCHESTRATOR ─── -->
+  <rect x="930" y="451" width="437" height="169" rx="8" fill="white" stroke="#fbbf24" stroke-width="1.3"/>
+  <rect x="930" y="451" width="437" height="24" rx="8" fill="#d97706"/>
+  <rect x="930" y="463" width="437" height="12" fill="#d97706"/>
+  <rect x="938" y="455" width="72" height="14" rx="7" fill="#92400e"/>
+  <text x="974" y="465" text-anchor="middle" font-size="8" font-weight="700" fill="white">MANUFACTURING</text>
+  <text x="1162" y="467" text-anchor="middle" font-size="10" font-weight="700" fill="white">ORCHESTRATOR  (gemini-3-pro-preview)</text>
+  <text x="1148" y="487" text-anchor="middle" font-size="9" font-weight="700" fill="#92400e">Understands plant ops intent — routes to right specialist</text>
+  <line x1="948" y1="495" x2="1358" y2="495" stroke="#fde68a" stroke-width="1"/>
+  <rect x="940"  y="500" width="130" height="44" rx="5" fill="#fef3c7" stroke="#fbbf24" stroke-width="0.8"/>
+  <text x="1005" y="516" text-anchor="middle" font-size="9" font-weight="700" fill="#78350f">Monitoring Agent</text>
+  <text x="1005" y="529" text-anchor="middle" font-size="8" fill="#92400e">Telemetry + anomaly detect</text>
+  <text x="1005" y="541" text-anchor="middle" font-size="7" fill="#a16207">gemini-2.5-flash</text>
+  <rect x="1083" y="500" width="130" height="44" rx="5" fill="#fef3c7" stroke="#fbbf24" stroke-width="0.8"/>
+  <text x="1148" y="516" text-anchor="middle" font-size="9" font-weight="700" fill="#78350f">Diagnostics Agent</text>
+  <text x="1148" y="529" text-anchor="middle" font-size="8" fill="#92400e">Root-cause + SOP grounding</text>
+  <text x="1148" y="541" text-anchor="middle" font-size="7" fill="#a16207">gemini-2.5-flash</text>
+  <rect x="1226" y="500" width="130" height="44" rx="5" fill="#fef3c7" stroke="#fbbf24" stroke-width="0.8"/>
+  <text x="1291" y="516" text-anchor="middle" font-size="9" font-weight="700" fill="#78350f">Recommendation</text>
+  <text x="1291" y="529" text-anchor="middle" font-size="8" fill="#92400e">Maint. plan + work order</text>
+  <text x="1291" y="541" text-anchor="middle" font-size="7" fill="#a16207">gemini-2.5-flash</text>
+  <line x1="948" y1="551" x2="1358" y2="551" stroke="#fde68a" stroke-width="1"/>
+  <text x="1148" y="566" text-anchor="middle" font-size="9" fill="#78350f">RAG: SOPs, equipment manuals, parts catalogs  |  text-embedding-004</text>
+  <text x="1148" y="580" text-anchor="middle" font-size="9" fill="#78350f">Vertex AI Vector Index (Manufacturing) + local JSONL fallback</text>
+  <text x="1148" y="594" text-anchor="middle" font-size="9" fill="#78350f">Tools: telemetry_api, parts_api, workorder_api</text>
+  <text x="1148" y="608" text-anchor="middle" font-size="9" fill="#78350f">Deployed: Vertex AI Reasoning Engine (Agent Engine)</text>
+
+  <line x1="700" y1="633" x2="700" y2="653" stroke="#64748b" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowhead)"/>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!-- ROW 4: MCP TOOL GATEWAY  (y 656-748) -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <rect x="20" y="656" width="1360" height="92" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="20" y="656" width="1360" height="26" rx="10" fill="#047857"/>
+  <rect x="20" y="670" width="1360" height="12" fill="#047857"/>
+  <text x="700" y="674" text-anchor="middle" font-size="12" font-weight="700" fill="white">MCP TOOL GATEWAY  —  FastMCP HTTP  |  JSON-RPC  |  Bearer Token Auth  |  Cloud Run: geap-tools-gateway</text>
+
+  <!-- tool pills -->
+  <rect x="46"   y="692" width="136" height="22" rx="11" fill="#6ee7b7" stroke="#059669" stroke-width="0.8"/>
+  <text x="114"  y="707" text-anchor="middle" font-size="9" fill="#064e3b">Product Search (RAG)</text>
+  <rect x="192"  y="692" width="122" height="22" rx="11" fill="#6ee7b7" stroke="#059669" stroke-width="0.8"/>
+  <text x="253"  y="707" text-anchor="middle" font-size="9" fill="#064e3b">Inventory Lookup</text>
+  <rect x="324"  y="692" width="124" height="22" rx="11" fill="#6ee7b7" stroke="#059669" stroke-width="0.8"/>
+  <text x="386"  y="707" text-anchor="middle" font-size="9" fill="#064e3b">Order History (BQ)</text>
+  <rect x="458"  y="692" width="128" height="22" rx="11" fill="#6ee7b7" stroke="#059669" stroke-width="0.8"/>
+  <text x="522"  y="707" text-anchor="middle" font-size="9" fill="#064e3b">Promotions Engine</text>
+  <rect x="596"  y="692" width="122" height="22" rx="11" fill="#a7f3d0" stroke="#059669" stroke-width="0.8"/>
+  <text x="657"  y="707" text-anchor="middle" font-size="9" fill="#064e3b">Property Listings</text>
+  <rect x="728"  y="692" width="114" height="22" rx="11" fill="#a7f3d0" stroke="#059669" stroke-width="0.8"/>
+  <text x="785"  y="707" text-anchor="middle" font-size="9" fill="#064e3b">Tour Scheduler</text>
+  <rect x="852"  y="692" width="132" height="22" rx="11" fill="#d1fae5" stroke="#059669" stroke-width="0.8"/>
+  <text x="918"  y="707" text-anchor="middle" font-size="9" fill="#064e3b">Telemetry Monitor</text>
+  <rect x="994"  y="692" width="106" height="22" rx="11" fill="#d1fae5" stroke="#059669" stroke-width="0.8"/>
+  <text x="1047" y="707" text-anchor="middle" font-size="9" fill="#064e3b">Parts Lookup</text>
+  <rect x="1110" y="692" width="130" height="22" rx="11" fill="#d1fae5" stroke="#059669" stroke-width="0.8"/>
+  <text x="1175" y="707" text-anchor="middle" font-size="9" fill="#064e3b">Work Order Draft</text>
+
+  <text x="700" y="737" text-anchor="middle" font-size="9" fill="#065f46">Agents call tools via MCP protocol  |  Tools return grounded data  |  Orchestrator composes and cites final answer  |  9 tools across 3 domains</text>
+
+  <line x1="700" y1="751" x2="700" y2="771" stroke="#64748b" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowhead)"/>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!-- ROW 5: GOOGLE CLOUD  (y 774-896) -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <rect x="20" y="774" width="1360" height="122" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="20" y="774" width="1360" height="26" rx="10" fill="#1d4ed8"/>
+  <rect x="20" y="788" width="1360" height="12" fill="#1d4ed8"/>
+  <text x="700" y="792" text-anchor="middle" font-size="12" font-weight="700" fill="white">GOOGLE CLOUD PLATFORM  —  Project: YOUR_GCP_PROJECT_ID  |  Region: us-central1</text>
+
+  <!-- 5 data boxes -->
+  <rect x="32"   y="810" width="252" height="76" rx="7" fill="white" stroke="#93c5fd" stroke-width="1"/>
+  <text x="158"  y="829" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">Gemini Models (Vertex AI)</text>
+  <text x="158"  y="845" text-anchor="middle" font-size="9" fill="#1e40af">Orchestrators: gemini-3-pro-preview</text>
+  <text x="158"  y="859" text-anchor="middle" font-size="9" fill="#1e40af">Sub-agents: gemini-2.5-flash</text>
+  <text x="158"  y="873" text-anchor="middle" font-size="9" fill="#1e40af">Embeddings: text-embedding-004</text>
+  <text x="158"  y="882" text-anchor="middle" font-size="8" fill="#60a5fa">GOOGLE_GENAI_USE_VERTEXAI=TRUE</text>
+
+  <rect x="296"  y="810" width="252" height="76" rx="7" fill="white" stroke="#93c5fd" stroke-width="1"/>
+  <text x="422"  y="829" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">BigQuery</text>
+  <text x="422"  y="845" text-anchor="middle" font-size="9" fill="#1e40af">Dataset: retail</text>
+  <text x="422"  y="859" text-anchor="middle" font-size="9" fill="#1e40af">Tables: orders, products</text>
+  <text x="422"  y="873" text-anchor="middle" font-size="9" fill="#1e40af">Row-Level Security per user</text>
+  <text x="422"  y="882" text-anchor="middle" font-size="8" fill="#60a5fa">BQ_DATASET=retail</text>
+
+  <rect x="560"  y="810" width="280" height="76" rx="7" fill="white" stroke="#93c5fd" stroke-width="1"/>
+  <text x="700"  y="829" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">Vertex AI Vector Search</text>
+  <text x="700"  y="845" text-anchor="middle" font-size="9" fill="#1e40af">3 indexes: Retail / PropTech / Manufacturing</text>
+  <text x="700"  y="859" text-anchor="middle" font-size="9" fill="#1e40af">GCS: YOUR_GCP_PROJECT_ID-vector-search-staging</text>
+  <text x="700"  y="873" text-anchor="middle" font-size="9" fill="#1e40af">Local JSONL fallback (RETRIEVAL_BACKEND=local)</text>
+  <text x="700"  y="882" text-anchor="middle" font-size="8" fill="#60a5fa">build/vector_index/</text>
+
+  <rect x="852"  y="810" width="262" height="76" rx="7" fill="white" stroke="#93c5fd" stroke-width="1"/>
+  <text x="983"  y="829" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">Vertex AI Reasoning Engines</text>
+  <text x="983"  y="845" text-anchor="middle" font-size="9" fill="#1e40af">Retail Agent Engine (deployed)</text>
+  <text x="983"  y="859" text-anchor="middle" font-size="9" fill="#1e40af">PropTech Agent Engine (deployed)</text>
+  <text x="983"  y="873" text-anchor="middle" font-size="9" fill="#1e40af">Manufacturing Agent Engine (deployed)</text>
+  <text x="983"  y="882" text-anchor="middle" font-size="8" fill="#60a5fa">AGENT_ENGINE_LOCATION=us-central1</text>
+
+  <rect x="1126" y="810" width="242" height="76" rx="7" fill="white" stroke="#93c5fd" stroke-width="1"/>
+  <text x="1247" y="829" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">Cloud Run + GCS</text>
+  <text x="1247" y="845" text-anchor="middle" font-size="9" fill="#1e40af">MCP Tools Gateway (deployed)</text>
+  <text x="1247" y="859" text-anchor="middle" font-size="9" fill="#1e40af">geap-tools-gateway-*.run.app</text>
+  <text x="1247" y="873" text-anchor="middle" font-size="9" fill="#1e40af">Knowledge base files in GCS buckets</text>
+  <text x="1247" y="882" text-anchor="middle" font-size="8" fill="#60a5fa">Eval: Tool-call F1 + latency golden JSONL</text>
+
+  <!-- ░░░ FOOTER ░░░ -->
+  <rect x="0" y="906" width="1400" height="44" fill="#0f172a"/>
+  <text x="700" y="924" text-anchor="middle" font-size="10" fill="#94a3b8">Key patterns: Multi-Agent Architecture  |  MCP Protocol  |  RAG (Vector Search)  |  Gemini ADK  |  FastMCP  |  Vertex AI Agent Engine  |  Gemini Enterprise</text>
+  <text x="700" y="940" text-anchor="middle" font-size="9" fill="#64748b">Orchestrators: gemini-3-pro-preview  |  Sub-agents: gemini-2.5-flash  |  Embeddings: text-embedding-004  |  Project: YOUR_GCP_PROJECT_ID</text>
+
+</svg>

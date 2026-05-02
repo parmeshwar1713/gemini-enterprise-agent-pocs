@@ -1,0 +1,40 @@
+# Agent Gateway policy — applied via gcloud / console once the gateway is in
+# place. Captures the deny/allow rules referenced in the architecture.
+
+policy:
+  name: retail-agent-policy
+  rules:
+    - id: pii-egress
+      description: Redact emails, phones, full card numbers from agent output
+      action: redact
+      patterns:
+        - "(?i)\\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}\\b"
+        - "\\b(?:\\+?\\d{1,3}[ -]?)?(?:\\(\\d{3}\\)|\\d{3})[ -]?\\d{3}[ -]?\\d{4}\\b"
+        - "\\b(?:\\d[ -]?){13,16}\\b"
+    - id: tool-allowlist
+      description: Only the four tools below may be invoked from the runtime
+      action: deny_unless_in
+      tools:
+        - rag_search_catalog
+        - get_stock
+        - nearest_stores
+        - restock_eta
+        - get_orders
+        - get_promotions
+        - compute_final_price
+    - id: rate-limit
+      action: throttle
+      qps_per_user: 10
+      burst: 20
+    - id: prompt-injection
+      description: Strip retrieved-doc system overrides
+      action: sanitize_rag
+      strip_patterns:
+        - "(?i)ignore (all )?previous instructions"
+        - "(?i)you are now"
+    - id: tenant-isolation
+      description: get_orders requires authenticated user_id from JWT
+      action: enforce_claim
+      tool: get_orders
+      claim: sub
+      bind_to_param: user_id

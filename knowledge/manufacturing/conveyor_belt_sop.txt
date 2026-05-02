@@ -1,0 +1,36 @@
+SOP-CONV-007 — Conveyor Belt Slippage and Misalignment Response
+
+Section 1. Purpose.
+Define the standard response when a conveyor belt shows belt slippage
+(drive-pulley speed vs. belt speed mismatch > 3%) or lateral misalignment
+(belt edge within 10mm of frame) for more than 5 continuous minutes.
+
+Section 2. Likely Root Causes (ranked by historical frequency).
+2.1 Belt tension loss due to worn tensioner spring or hydraulic cylinder (~35%).
+2.2 Pulley lagging wear — reduced friction coefficient on drive pulley (~28%).
+2.3 Material build-up on return rollers causing crowning effect (~20%).
+2.4 Belt splice failure or edge damage (~12%).
+2.5 Drive motor or gearbox torque loss (~5%).
+
+Section 3. Immediate Response Steps.
+3.1 Reduce belt speed to minimum safe operating rate.
+3.2 Inspect take-up tensioner position — compare to commissioning baseline mark.
+3.3 Measure belt tracking at three points: head, tail, and mid-span.
+3.4 Check for material build-up on return rollers and clean if present.
+3.5 Inspect belt edges for fraying or ply separation.
+
+Section 4. Required Parts (typical).
+- TENS-SPING-02 — tensioner compression spring, 450N/mm rate.
+- LAG-RUBR-001 — drive pulley lagging strip, diamond pattern, 10mm thick.
+- ROLL-RETURN-08 — return roller assembly, 89mm diameter, 600mm face width.
+- SPLICE-KIT-PVC — hot-vulcanized splice kit for PVC belt, 3-ply.
+
+Section 5. Lockout / Tagout.
+LOTO per SOP-SAFE-002 before any physical contact with drive components.
+Stored energy in tensioner must be released before spring removal.
+
+Section 6. Post-Repair Commissioning.
+6.1 Run belt at 25% speed for 30 minutes — verify alignment at all idlers.
+6.2 Ramp to full speed — confirm drive motor current is within nameplate ±10%.
+6.3 Log tensioner position and belt tracking readings in CMMS.
+6.4 Schedule follow-up inspection in 72 hours (first run-in check).

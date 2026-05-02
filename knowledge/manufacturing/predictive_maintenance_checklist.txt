@@ -1,0 +1,47 @@
+Predictive Maintenance Program — Plant-Wide Checklist and Thresholds
+
+Document: PM-GUIDE-001 | Revision: 3 | Effective: 2024-01-15
+
+1. Vibration Monitoring (ISO 10816-3).
+   Severity zones for rotating machinery (velocity RMS, mm/s):
+   Zone A — New machine, acceptable: < 2.3 mm/s
+   Zone B — Long-term acceptable: 2.3–4.5 mm/s
+   Zone C — Alarm; investigate within 72 hours: 4.5–7.1 mm/s
+   Zone D — Danger; immediate shutdown required: > 7.1 mm/s
+
+   Assets on route (weekly handheld measurement):
+   - All centrifugal pumps (PUMP series): measure at drive-end and NDE bearing housings.
+   - Conveyor drive motors (CONV series): radial and axial on motor and gearbox.
+   - Compressors (COMP series): tri-axial on each bearing pad.
+   - CNC spindle bearings (CNC series): axial at spindle nose.
+
+2. Thermal Imaging (Quarterly Thermographic Survey).
+   Alert thresholds (delta above ambient):
+   - Electrical panels and MCC: > 15°C delta → investigate immediately.
+   - Motor windings: > 20°C delta above nameplate class limit.
+   - Bearing housings: > 30°C delta → flag for vibration correlation.
+   - Refractory surfaces: per process-specific limits.
+
+3. Oil and Lubricant Analysis.
+   Sample intervals:
+   - Gearboxes (heavy-duty): every 2,000 operating hours or 6 months.
+   - Hydraulic systems: every 1,000 hours.
+   - Compressor oil: every 1,500 hours.
+   Action thresholds: particle count ISO 4406 > 21/19/16 → drain and refill.
+   Viscosity deviation > ±15% from nominal → condemn and replace.
+
+4. Ultrasonic Leak Detection (Monthly).
+   Apply to all pressurized systems: steam traps, pneumatic valves, compressed
+   air lines, refrigerant circuits. Log dB level and compare trend. Any reading
+   increasing > 6 dB month-over-month requires physical inspection.
+
+5. Motor Current Signature Analysis (MCSA).
+   Performed during scheduled downtime. Detects: broken rotor bars (sideband at
+   slip frequency), eccentricity (2× line frequency sidebands), bearing defects
+   (BPFO/BPFI sidebands). Report issued to reliability engineer within 5 days.
+
+6. KPIs and Reporting.
+   - Mean Time Between Failures (MTBF) target: ≥ 8,760 hours (1 year) per asset class.
+   - Planned Maintenance Percentage (PMP) target: ≥ 85% of all maintenance hours.
+   - Corrective Maintenance Ratio (CMR) target: ≤ 15%.
+   - Monthly PdM findings report submitted to Plant Manager by the 5th of each month.

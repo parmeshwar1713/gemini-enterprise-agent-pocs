@@ -1,0 +1,18 @@
+Industrial Boiler Pressure Drift SOP
+
+Applicable assets: BOILER-02 and similar low-pressure process boilers.
+
+Symptoms: pressure drift, burner short cycling, high stack temperature, ignition retries, relief valve weeping, or feedwater level instability.
+
+Initial checks:
+1. Confirm boiler room access, PPE, and lockout/tagout requirements.
+2. Compare pressure trend, temperature trend, burner cycle count, and makeup water events.
+3. Inspect pressure relief valve tag date and calibration record.
+4. Verify low-water cutoff test status and feedwater valve response.
+5. Review ignition controller alarm history and flame sensor cleanliness.
+
+Recommended actions:
+- If pressure is rising while demand is stable, inspect control valve response and pressure sensor calibration.
+- If pressure oscillates with frequent burner starts, check burner tuning and low-fire hold settings.
+- If relief valve leakage is observed, do not cap or isolate it; replace or recalibrate according to maintenance policy.
+- Emergency work orders require plant manager approval.

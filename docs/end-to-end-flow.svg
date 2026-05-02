@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M 0 0 L 12 6 L 0 12 z" fill="#667085"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#101828" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .bg { fill: #f6f7fb; }
+      .title { font: 700 48px Arial, sans-serif; fill: #ffffff; }
+      .subtitle { font: 400 22px Arial, sans-serif; fill: #d8deea; }
+      .h2 { font: 700 26px Arial, sans-serif; fill: #101828; }
+      .h3 { font: 700 21px Arial, sans-serif; fill: #101828; }
+      .label { font: 700 19px Arial, sans-serif; fill: #101828; }
+      .small { font: 400 16px Arial, sans-serif; fill: #5b6475; }
+      .whiteLabel { font: 700 19px Arial, sans-serif; fill: #ffffff; }
+      .whiteSmall { font: 400 16px Arial, sans-serif; fill: #ffffff; }
+      .panel { fill: #ffffff; stroke: #dde3ec; stroke-width: 2; filter: url(#shadow); }
+      .lane { fill: #fbfcfe; stroke: #dce3ed; stroke-width: 2; }
+      .entry { fill: #0f766e; stroke: #115e59; stroke-width: 3; }
+      .orch { fill: #1d4ed8; stroke: #1e3a8a; stroke-width: 3; }
+      .agent { fill: #e8fbff; stroke: #0891b2; stroke-width: 3; }
+      .data { fill: #fff4cf; stroke: #d97706; stroke-width: 3; }
+      .answer { fill: #16a34a; stroke: #166534; stroke-width: 3; }
+      .line { stroke: #667085; stroke-width: 4; fill: none; marker-end: url(#arrow); }
+      .thinLine { stroke: #98a2b3; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .dash { stroke: #98a2b3; stroke-width: 3; stroke-dasharray: 8 8; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect class="bg" width="1800" height="1200"/>
+  <rect x="0" y="0" width="1800" height="150" fill="#101827"/>
+  <text class="title" x="70" y="68">POC_GEAP End-to-End Flow</text>
+  <text class="subtitle" x="70" y="108">Three Gemini Enterprise Agent Platform POCs on ADK, GenAI Vector, shared tools, eval, and Vertex Agent Runtime.</text>
+
+  <rect class="panel" x="55" y="185" width="1690" height="650" rx="12"/>
+  <text class="h2" x="85" y="230">Executive Architecture</text>
+
+  <rect class="entry" x="85" y="310" width="190" height="96" rx="12"/>
+  <text class="whiteLabel" x="115" y="348">User / Evaluator</text>
+  <text class="whiteSmall" x="115" y="377">Asks a domain</text>
+  <text class="whiteSmall" x="115" y="399">question</text>
+
+  <path class="line" d="M 280 358 L 365 358"/>
+
+  <rect class="entry" x="375" y="310" width="210" height="96" rx="12"/>
+  <text class="whiteLabel" x="413" y="348">ADK Web UI</text>
+  <text class="whiteSmall" x="414" y="377">make run</text>
+  <text class="whiteSmall" x="414" y="399">port 8000</text>
+
+  <path class="line" d="M 590 358 L 675 358"/>
+
+  <rect class="lane" x="690" y="270" width="280" height="485" rx="12"/>
+  <text class="h3" x="725" y="307">Retail POC</text>
+  <rect class="orch" x="725" y="330" width="210" height="75" rx="10"/>
+  <text class="whiteLabel" x="752" y="360">RetailOrchestrator</text>
+  <text class="whiteSmall" x="771" y="386">Shopper router</text>
+  <rect class="agent" x="725" y="425" width="210" height="78" rx="10"/>
+  <text class="label" x="765" y="456">CustomerAgent</text>
+  <text class="small" x="758" y="482">Catalog + orders</text>
+  <rect class="agent" x="725" y="520" width="210" height="78" rx="10"/>
+  <text class="label" x="765" y="551">InventoryAgent</text>
+  <text class="small" x="758" y="577">Stock + restock ETA</text>
+  <rect class="agent" x="725" y="615" width="210" height="78" rx="10"/>
+  <text class="label" x="765" y="646">PromotionAgent</text>
+  <text class="small" x="758" y="672">Final price logic</text>
+
+  <rect class="lane" x="1000" y="270" width="280" height="485" rx="12"/>
+  <text class="h3" x="1035" y="307">PropTech POC</text>
+  <rect class="orch" x="1035" y="330" width="210" height="75" rx="10"/>
+  <text class="whiteLabel" x="1051" y="360">PropTechOrchestrator</text>
+  <text class="whiteSmall" x="1080" y="386">Property router</text>
+  <rect class="agent" x="1035" y="425" width="210" height="78" rx="10"/>
+  <text class="label" x="1071" y="456">BuyerAssistant</text>
+  <text class="small" x="1060" y="482">Search + compare</text>
+  <rect class="agent" x="1035" y="520" width="210" height="78" rx="10"/>
+  <text class="label" x="1056" y="551">KnowledgeAgent</text>
+  <text class="small" x="1060" y="577">Docs Q&amp;A</text>
+  <rect class="agent" x="1035" y="615" width="210" height="78" rx="10"/>
+  <text class="label" x="1072" y="646">SchedulerAgent</text>
+  <text class="small" x="1061" y="672">Tours + booking</text>
+
+  <rect class="lane" x="1310" y="270" width="280" height="485" rx="12"/>
+  <text class="h3" x="1345" y="307">Manufacturing POC</text>
+  <rect class="orch" x="1345" y="330" width="210" height="75" rx="10"/>
+  <text class="whiteLabel" x="1356" y="360">Mfg Orchestrator</text>
+  <text class="whiteSmall" x="1377" y="386">Plant ops router</text>
+  <rect class="agent" x="1345" y="425" width="210" height="78" rx="10"/>
+  <text class="label" x="1381" y="456">MonitoringAgent</text>
+  <text class="small" x="1380" y="482">Telemetry + anomalies</text>
+  <rect class="agent" x="1345" y="520" width="210" height="78" rx="10"/>
+  <text class="label" x="1380" y="551">DiagnosticsAgent</text>
+  <text class="small" x="1370" y="577">Root cause + SOPs</text>
+  <rect class="agent" x="1345" y="615" width="210" height="78" rx="10"/>
+  <text class="label" x="1366" y="646">RecommendationAgent</text>
+  <text class="small" x="1370" y="672">CMMS draft order</text>
+
+  <path class="thinLine" d="M 970 510 L 995 510"/>
+  <path class="thinLine" d="M 1280 510 L 1305 510"/>
+
+  <path class="line" d="M 1595 460 L 1668 460"/>
+  <rect class="answer" x="1680" y="405" width="65" height="110" rx="12"/>
+  <text class="whiteLabel" transform="translate(1720 498) rotate(-90)">Answer</text>
+
+  <rect class="panel" x="85" y="515" width="520" height="275" rx="12" filter="none"/>
+  <text class="h3" x="115" y="555">Shared Data and Tool Plane</text>
+  <rect class="data" x="115" y="580" width="210" height="72" rx="10"/>
+  <text class="label" x="145" y="610">GenAI Vector</text>
+  <text class="small" x="143" y="635">Catalog, docs, SOPs</text>
+  <rect class="data" x="365" y="580" width="205" height="72" rx="10"/>
+  <text class="label" x="430" y="610">BigQuery</text>
+  <text class="small" x="411" y="635">Order history</text>
+  <rect class="data" x="115" y="680" width="210" height="72" rx="10"/>
+  <text class="label" x="143" y="710">MCP Gateway</text>
+  <text class="small" x="151" y="735">port 8080</text>
+  <rect class="data" x="365" y="680" width="205" height="72" rx="10"/>
+  <text class="label" x="394" y="710">Mock Systems</text>
+  <text class="small" x="391" y="735">ERP, MLS, CMMS</text>
+
+  <path class="dash" d="M 605 615 C 650 615, 650 465, 725 465"/>
+  <path class="dash" d="M 605 615 C 720 615, 910 560, 1035 560"/>
+  <path class="dash" d="M 605 615 C 800 660, 1150 560, 1345 560"/>
+  <path class="dash" d="M 605 715 C 780 735, 1110 685, 1345 655"/>
+
+  <rect class="panel" x="55" y="875" width="1690" height="260" rx="12"/>
+  <text class="h2" x="85" y="920">Build, Evaluate, Deploy Lifecycle</text>
+
+  <rect class="agent" x="95" y="965" width="225" height="92" rx="12"/>
+  <text class="label" x="172" y="1000">Install</text>
+  <text class="small" x="153" y="1028">make install</text>
+  <path class="line" d="M 325 1011 L 390 1011"/>
+
+  <rect class="agent" x="400" y="965" width="225" height="92" rx="12"/>
+  <text class="label" x="466" y="1000">Run Tools</text>
+  <text class="small" x="453" y="1028">make tools-serve</text>
+  <path class="line" d="M 630 1011 L 695 1011"/>
+
+  <rect class="agent" x="705" y="965" width="225" height="92" rx="12"/>
+  <text class="label" x="771" y="1000">Run Agents</text>
+  <text class="small" x="777" y="1028">make run</text>
+  <path class="line" d="M 935 1011 L 1000 1011"/>
+
+  <rect class="data" x="1010" y="965" width="225" height="92" rx="12"/>
+  <text class="label" x="1052" y="1000">Knowledge</text>
+  <text class="small" x="1063" y="1028">make knowledge</text>
+  <path class="line" d="M 1240 1011 L 1305 1011"/>
+
+  <rect class="data" x="1315" y="965" width="175" height="92" rx="12"/>
+  <text class="label" x="1362" y="1000">Eval</text>
+  <text class="small" x="1360" y="1028">make eval-all</text>
+  <path class="line" d="M 1495 1011 L 1560 1011"/>
+
+  <rect class="answer" x="1570" y="965" width="145" height="92" rx="12"/>
+  <text class="whiteLabel" x="1610" y="1000">Deploy</text>
+  <text class="whiteSmall" x="1593" y="1028">make deploy-all</text>
+</svg>

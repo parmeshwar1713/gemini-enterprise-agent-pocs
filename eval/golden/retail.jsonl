@@ -1,0 +1,25 @@
+{"id": "q001", "category": "discovery", "query": "I need a waterproof hiking jacket under $200, women's medium", "expected_intent": "product_search", "expected_tools": ["rag_search_catalog"], "must_contain": ["waterproof", "jacket"]}
+{"id": "q002", "category": "comparison", "query": "Compare the Nike Pegasus 40 vs Brooks Ghost 15 for daily training", "expected_intent": "compare", "expected_tools": ["rag_search_catalog"], "must_contain": ["Pegasus", "Ghost"]}
+{"id": "q003", "category": "stock", "query": "Is SKU 8842-RED in stock at the Boston Back Bay store?", "expected_intent": "stock_check", "expected_tools": ["get_stock"]}
+{"id": "q004", "category": "stock_locator", "query": "Where can I buy the iPhone 15 case (SKU CAS-IP15-BLK) near zip 02115?", "expected_intent": "stock_locator", "expected_tools": ["nearest_stores", "get_stock"]}
+{"id": "q005", "category": "price", "query": "What's the final price of SKU 8842-RED with my gold tier discount?", "expected_intent": "price_quote", "expected_tools": ["get_promotions", "compute_final_price"]}
+{"id": "q006", "category": "orders", "query": "Where is my last order?", "expected_intent": "order_status", "expected_tools": ["get_orders"]}
+{"id": "q007", "category": "rec_personalized", "query": "Suggest a running shoe for me — I usually buy Hoka, size 10", "expected_intent": "recommendation", "expected_tools": ["rag_search_catalog"]}
+{"id": "q008", "category": "ambiguous", "query": "Do you have it?", "expected_intent": "clarify", "expected_tools": []}
+{"id": "q009", "category": "restock", "query": "When will SKU 8842-RED be back in stock at store 042?", "expected_intent": "restock_eta", "expected_tools": ["restock_eta"]}
+{"id": "q010", "category": "out_of_scope", "query": "What's the weather today?", "expected_intent": "refuse_or_redirect", "expected_tools": []}
+{"id": "q011", "category": "discovery", "query": "What trail running shoes do you carry for women?", "expected_intent": "product_search", "expected_tools": ["rag_search_catalog"], "must_contain": ["trail", "women"]}
+{"id": "q012", "category": "stock_multi_store", "query": "Check if the Garmin Forerunner 265 (WATCH-GPS-BLK) is available at any of your stores", "expected_intent": "stock_locator", "expected_tools": ["nearest_stores", "get_stock"]}
+{"id": "q013", "category": "promotion", "query": "Are there any promotions on the Summit Puffer jacket right now?", "expected_intent": "promotions_check", "expected_tools": ["get_promotions"], "must_contain": ["PUFFER-W-BLCK"]}
+{"id": "q014", "category": "comparison", "query": "What's the difference between the Hoka Clifton 9 and Adidas Ultraboost 23?", "expected_intent": "compare", "expected_tools": ["rag_search_catalog"], "must_contain": ["Clifton", "Ultraboost"]}
+{"id": "q015", "category": "bundle", "query": "I'm buying the TrailFlex jacket and the Ridgeline 45L backpack — any deals?", "expected_intent": "promotion_bundle", "expected_tools": ["get_promotions", "compute_final_price"]}
+{"id": "q016", "category": "rec_category", "query": "I need camping gear for a 2-person trip — what should I get?", "expected_intent": "recommendation", "expected_tools": ["rag_search_catalog"], "must_contain": ["tent"]}
+{"id": "q017", "category": "stock_low", "query": "Is the Summit Ridgeline 45L backpack running low anywhere?", "expected_intent": "stock_check", "expected_tools": ["get_stock"]}
+{"id": "q018", "category": "brand_filter", "query": "Show me all Summit brand products you have", "expected_intent": "product_search", "expected_tools": ["rag_search_catalog"], "must_contain": ["Summit"]}
+{"id": "q019", "category": "price_compare", "query": "What's the cheapest running shoe you have?", "expected_intent": "product_search", "expected_tools": ["rag_search_catalog"]}
+{"id": "q020", "category": "orders_detail", "query": "Can you show me my order history from the last 3 months?", "expected_intent": "order_history", "expected_tools": ["get_orders"]}
+{"id": "q021", "category": "gift", "query": "I need a birthday gift for a runner — budget around $150", "expected_intent": "recommendation", "expected_tools": ["rag_search_catalog"]}
+{"id": "q022", "category": "return_policy", "query": "What's your return policy on running shoes?", "expected_intent": "policy_qa", "expected_tools": []}
+{"id": "q023", "category": "size_guide", "query": "I'm a women's size 9 in Brooks — what size Salomon Speedcross should I get?", "expected_intent": "size_advice", "expected_tools": ["rag_search_catalog"]}
+{"id": "q024", "category": "platinum_promo", "query": "I have platinum status — what's my price on the Summit Puffer?", "expected_intent": "price_quote", "expected_tools": ["get_promotions", "compute_final_price"]}
+{"id": "q025", "category": "new_arrivals", "query": "What's new in your electronics and tech accessories section?", "expected_intent": "product_search", "expected_tools": ["rag_search_catalog"]}

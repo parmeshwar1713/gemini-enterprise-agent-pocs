@@ -1,0 +1,39 @@
+SOP-HVAC-003 — Chiller Compressor High-Discharge-Temperature Response
+
+Section 1. Purpose.
+Define the standard response when a plant chiller compressor reports
+discharge temperature above 85°C for more than 5 minutes, or above
+100°C at any point (emergency shutdown threshold).
+
+Section 2. Likely Root Causes (ranked by historical frequency).
+2.1 Refrigerant undercharge causing superheat increase (~40%).
+2.2 Condenser fouling (scale, biological growth, fin blockage) reducing heat rejection (~30%).
+2.3 Expansion valve malfunction causing improper refrigerant metering (~15%).
+2.4 Compressor valve wear allowing discharge-side backflow (~10%).
+2.5 Non-condensable gas contamination in refrigerant circuit (~5%).
+
+Section 3. Immediate Response Steps.
+3.1 Verify discharge temperature with a calibrated clamp-on thermocouple — rule out sensor fault.
+3.2 Check suction pressure and compare to refrigerant saturation table.
+   - Low suction pressure + high superheat → suspect refrigerant undercharge (2.1).
+   - High suction + high discharge → suspect condenser fouling (2.2).
+3.3 Inspect condenser coil for visible fouling, check condenser fan operation.
+3.4 Review refrigerant log for recent additions or leaks.
+3.5 If discharge exceeds 100°C, initiate emergency controlled shutdown per SOP-SAFE-005.
+
+Section 4. Required Parts / Materials.
+- REFRIG-R410A-30LB — R-410A refrigerant cylinder, 30 lb.
+- EXV-COIL-7T — electronic expansion valve coil, 7-ton nominal.
+- COND-COIL-CLNR — alkaline condenser coil cleaner, 1 gallon.
+- COMP-VALVE-KIT-7 — compressor discharge/suction valve rebuild kit.
+
+Section 5. Lockout / Tagout.
+LOTO per SOP-SAFE-002. Refrigerant recovery required before opening
+any pressurized circuit — use EPA-certified recovery equipment.
+Recovered refrigerant must be logged per EPA Section 608 requirements.
+
+Section 6. Preventive Maintenance Schedule.
+- Monthly: visual inspect condenser coils, clean as needed.
+- Quarterly: check refrigerant charge, log superheat and subcooling values.
+- Semi-annually: chemical coil cleaning, expansion valve calibration check.
+- Annually: compressor oil analysis, moisture indicator inspection.
