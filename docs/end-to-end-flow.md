@@ -59,7 +59,7 @@ flowchart LR
     MR --> TS
 
     TS --> MOCK[Mock enterprise systems<br/>inventory, listings, telemetry,<br/>parts, calendar, CMMS]
-    RET --> KB[knowledge/{domain}<br/>sample docs and catalog]
+    RET --> KB[Domain knowledge files<br/>sample docs and catalog]
 
     RO --> ANS[Grounded final answer]
     PO --> ANS
