@@ -3,6 +3,19 @@
 Multi-agent POCs for **Retail**, **PropTech**, and **Manufacturing** on the
 **Gemini Enterprise Agent Platform** (Vertex AI + ADK).
 
+## Architecture At A Glance
+
+![POC_GEAP architecture diagram](architecture_diagram.png)
+
+The POC routes Gemini Enterprise users to three domain orchestrators. Each
+orchestrator delegates to specialist sub-agents, which call retrieval,
+BigQuery, and the Cloud Run MCP tool gateway for grounded enterprise-style
+answers.
+
+For the detailed walkthrough, see
+[docs/end-to-end-flow.md](docs/end-to-end-flow.md) and
+[docs/POC_GEAP_Project_Documentation.html](docs/POC_GEAP_Project_Documentation.html).
+
 ## Layout
 
 ```
